@@ -10,3 +10,5 @@ A simple tool for analyzing words in text.
 
 ## Purpose
 To help users understand text content.
+## Usage
+Enter a text passage to analyze how frequently different words appear.

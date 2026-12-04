@@ -12,3 +12,5 @@ A simple tool for analyzing words in text.
 To help users understand text content.
 ## Usage
 Enter a text passage to analyze how frequently different words appear.
+## Example
+Analyze "hello world hello" to find that hello appears twice.

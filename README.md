@@ -14,3 +14,5 @@ To help users understand text content.
 Enter a text passage to analyze how frequently different words appear.
 ## Example
 Analyze "hello world hello" to find that hello appears twice.
+## Project Goals
+Make basic word frequency analysis accessible.

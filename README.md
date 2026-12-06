@@ -16,3 +16,6 @@ Enter a text passage to analyze how frequently different words appear.
 Analyze "hello world hello" to find that hello appears twice.
 ## Project Goals
 Make basic word frequency analysis accessible.
+## Key Benefits
+- Useful text statistics
+- Easy word analysis

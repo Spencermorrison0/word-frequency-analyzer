@@ -19,3 +19,5 @@ Make basic word frequency analysis accessible.
 ## Key Benefits
 - Useful text statistics
 - Easy word analysis
+## Future Improvements
+- Add alphabetical word sorting.

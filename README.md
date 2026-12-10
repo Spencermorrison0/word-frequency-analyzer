@@ -23,3 +23,5 @@ Make basic word frequency analysis accessible.
 - Add alphabetical word sorting.
 ## Usage Tips
 Use a clear text sample for meaningful word analysis.
+## Testing Checklist
+- [ ] Verify word counts using repeated words.
